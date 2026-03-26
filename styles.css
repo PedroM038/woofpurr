@@ -1413,15 +1413,20 @@ body {
 }
 
 @media (max-width: 420px) {
-    .phone-frame {
-        width: 100vw;
-        height: 100vh;
-        border-radius: 0;
-        box-shadow: none;
-    }
-
     body {
         padding: 0;
         background: var(--bg);
+        min-height: 100dvh;
+    }
+
+    .phone-frame {
+        width: 100vw;
+        height: 100dvh;
+        height: 100vh; /* fallback */
+        height: 100dvh;
+        position: fixed;
+        inset: 0;
+        border-radius: 0;
+        box-shadow: none;
     }
 }
