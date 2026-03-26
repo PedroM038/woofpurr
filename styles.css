@@ -165,6 +165,7 @@ body {
 /* ---------- App Content ---------- */
 .app-content {
     flex: 1;
+    min-height: 0;
     overflow: hidden;
     position: relative;
 }
@@ -1426,9 +1427,8 @@ body {
 
     .bottom-nav {
         padding: 6px 0 env(safe-area-inset-bottom, 8px);
-        position: sticky;
-        bottom: 0;
         z-index: 100;
+        flex-shrink: 0;
     }
 
     .nav-item {
